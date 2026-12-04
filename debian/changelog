@@ -1,3 +1,9 @@
+repository-dist (3:14.2-1) unstable; urgency=medium
+
+  * New upstream version (local package).
+
+ -- Patrick Schleizer <adrelanos@whonix.org>  Fri, 04 Dec 2026 13:43:16 +0000
+
 repository-dist (3:14.1-1) unstable; urgency=medium
 
   * New upstream version (local package).
